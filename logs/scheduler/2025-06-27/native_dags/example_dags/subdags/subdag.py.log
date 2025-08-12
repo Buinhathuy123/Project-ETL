@@ -1,0 +1,15 @@
+[2025-06-27T09:44:00.938+0700] {processor.py:161} INFO - Started process (PID=91861) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-06-27T09:44:00.938+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-06-27T09:44:00.939+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:44:00.938+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-06-27T09:44:00.939+0700] {processor.py:842} WARNING - No viable dags retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-06-27T09:44:00.963+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.026 seconds
+[2025-06-27T09:45:13.955+0700] {processor.py:161} INFO - Started process (PID=91955) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-06-27T09:45:13.955+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-06-27T09:45:13.956+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:13.956+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-06-27T09:45:13.956+0700] {processor.py:842} WARNING - No viable dags retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-06-27T09:45:13.981+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.027 seconds
+[2025-06-27T09:45:56.789+0700] {processor.py:161} INFO - Started process (PID=91994) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-06-27T09:45:56.789+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-06-27T09:45:56.789+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:56.789+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-06-27T09:45:56.790+0700] {processor.py:842} WARNING - No viable dags retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-06-27T09:45:56.817+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.029 seconds

@@ -1,0 +1,144 @@
+[2025-06-22T19:36:37.015+0700] {processor.py:161} INFO - Started process (PID=53965) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:36:37.015+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:36:37.016+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:36:37.015+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:36:37.024+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:36:37.095+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:36:37.095+0700] {override.py:1829} INFO - Created Permission View: can delete on DAG:hello_world_dag
+[2025-06-22T19:36:37.097+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:36:37.097+0700] {override.py:1829} INFO - Created Permission View: can edit on DAG:hello_world_dag
+[2025-06-22T19:36:37.099+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:36:37.099+0700] {override.py:1829} INFO - Created Permission View: can read on DAG:hello_world_dag
+[2025-06-22T19:36:37.099+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:36:37.099+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:36:37.102+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:36:37.101+0700] {dag.py:3118} INFO - Creating ORM DAG for hello_world_dag
+[2025-06-22T19:36:37.104+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:36:37.104+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:36:37.108+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.094 seconds
+[2025-06-22T19:44:15.807+0700] {processor.py:161} INFO - Started process (PID=54297) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:44:15.807+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:44:15.807+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:44:15.807+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:44:15.815+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:44:15.883+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:44:15.883+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:44:15.888+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:44:15.888+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:44:15.892+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.087 seconds
+[2025-06-22T19:45:39.648+0700] {processor.py:161} INFO - Started process (PID=54381) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:45:39.648+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:45:39.649+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:45:39.649+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:45:39.656+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:45:39.685+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:45:39.685+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:45:39.690+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:45:39.690+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:45:39.711+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.064 seconds
+[2025-06-22T19:46:52.844+0700] {processor.py:161} INFO - Started process (PID=54441) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:46:52.845+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:46:52.845+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:46:52.845+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:46:52.852+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:46:52.882+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:46:52.881+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:46:52.887+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:46:52.887+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:46:52.908+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.065 seconds
+[2025-06-22T19:47:35.897+0700] {processor.py:161} INFO - Started process (PID=54475) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:47:35.897+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:47:35.897+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:47:35.897+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:47:35.905+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:47:35.934+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:47:35.934+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:47:35.940+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:47:35.940+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:47:35.960+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.065 seconds
+[2025-06-22T19:48:18.305+0700] {processor.py:161} INFO - Started process (PID=54506) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:48:18.305+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:48:18.305+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:48:18.305+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:48:18.313+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:48:18.343+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:48:18.343+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:48:18.349+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:48:18.349+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:48:18.391+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.088 seconds
+[2025-06-22T19:49:00.937+0700] {processor.py:161} INFO - Started process (PID=54551) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:49:00.938+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:49:00.938+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:49:00.938+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:49:00.946+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:49:00.975+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:49:00.975+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:49:00.980+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:49:00.980+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:49:01.000+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.064 seconds
+[2025-06-22T19:49:42.408+0700] {processor.py:161} INFO - Started process (PID=54583) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:49:42.408+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:49:42.408+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:49:42.408+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:49:42.416+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:49:42.445+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:49:42.445+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:49:42.451+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:49:42.451+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:49:42.472+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.065 seconds
+[2025-06-22T19:50:24.396+0700] {processor.py:161} INFO - Started process (PID=54631) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:50:24.397+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:50:24.397+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:50:24.397+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:50:24.404+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:50:24.433+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:50:24.433+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:50:24.438+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:50:24.438+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:50:24.458+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.063 seconds
+[2025-06-22T19:51:04.689+0700] {processor.py:161} INFO - Started process (PID=54664) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:51:04.689+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:51:04.689+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:51:04.689+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:51:04.697+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:51:04.727+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:51:04.727+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:51:04.732+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:51:04.732+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:51:04.753+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.066 seconds
+[2025-06-22T19:52:17.029+0700] {processor.py:161} INFO - Started process (PID=54747) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:52:17.029+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:52:17.029+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:52:17.029+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:52:17.037+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:52:17.067+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:52:17.067+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:52:17.072+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:52:17.072+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:52:17.095+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.067 seconds
+[2025-06-22T19:52:59.794+0700] {processor.py:161} INFO - Started process (PID=55534) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:52:59.795+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:52:59.795+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:52:59.795+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:52:59.803+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:52:59.832+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:52:59.832+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:52:59.837+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:52:59.837+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:52:59.858+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.065 seconds
+[2025-06-22T19:53:40.006+0700] {processor.py:161} INFO - Started process (PID=55716) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:53:40.006+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:53:40.006+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:53:40.006+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:53:40.014+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:53:40.044+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:53:40.044+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:53:40.049+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:53:40.049+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:53:40.070+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.066 seconds
+[2025-06-22T19:54:22.888+0700] {processor.py:161} INFO - Started process (PID=56675) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:54:22.889+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:54:22.889+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:54:22.889+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:54:22.896+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:54:22.925+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:54:22.925+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:54:22.931+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:54:22.931+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:54:22.952+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.065 seconds
+[2025-06-22T19:55:05.890+0700] {processor.py:161} INFO - Started process (PID=56904) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:55:05.891+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:55:05.891+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:55:05.891+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:55:05.899+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:55:05.928+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:55:05.928+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:55:05.933+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:55:05.933+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-22 00:00:00+00:00, run_after=2025-06-23 00:00:00+00:00
+[2025-06-22T19:55:05.953+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.064 seconds
+[2025-06-22T19:55:47.370+0700] {processor.py:161} INFO - Started process (PID=57039) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:55:47.370+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:55:47.371+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:55:47.371+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:55:47.379+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:55:47.409+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:55:47.409+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:55:47.414+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:55:47.414+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-22 00:00:00+00:00, run_after=2025-06-23 00:00:00+00:00
+[2025-06-22T19:55:47.436+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.067 seconds
+[2025-06-22T19:56:27.071+0700] {processor.py:161} INFO - Started process (PID=57160) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:56:27.071+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:56:27.071+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:56:27.071+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:56:27.079+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:56:27.108+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:56:27.108+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:56:27.113+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:56:27.113+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-22 00:00:00+00:00, run_after=2025-06-23 00:00:00+00:00
+[2025-06-22T19:56:27.133+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.064 seconds
+[2025-06-22T19:57:08.799+0700] {processor.py:161} INFO - Started process (PID=57292) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:57:08.799+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:57:08.799+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:57:08.799+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:57:08.807+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:57:08.837+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:57:08.837+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:57:08.842+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:57:08.842+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-22 00:00:00+00:00, run_after=2025-06-23 00:00:00+00:00
+[2025-06-22T19:57:08.864+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.066 seconds
+[2025-06-22T19:57:50.355+0700] {processor.py:161} INFO - Started process (PID=57424) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:57:50.355+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:57:50.355+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:57:50.355+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:57:50.363+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:57:50.393+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:57:50.393+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:57:50.400+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:57:50.400+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-22 00:00:00+00:00, run_after=2025-06-23 00:00:00+00:00
+[2025-06-22T19:57:50.426+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.073 seconds
+[2025-06-22T19:58:33.372+0700] {processor.py:161} INFO - Started process (PID=57555) to work on /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:58:33.372+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow/dags/test.py for tasks to queue
+[2025-06-22T19:58:33.372+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:58:33.372+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:58:33.381+0700] {processor.py:840} INFO - DAG(s) 'hello_world_dag' retrieved from /Users/buinhathuy/airflow/dags/test.py
+[2025-06-22T19:58:33.411+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:58:33.411+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:58:33.416+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:58:33.416+0700] {dag.py:3954} INFO - Setting next_dagrun for hello_world_dag to 2025-06-22 00:00:00+00:00, run_after=2025-06-23 00:00:00+00:00
+[2025-06-22T19:58:33.443+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow/dags/test.py took 0.072 seconds

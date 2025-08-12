@@ -1,0 +1,161 @@
+[2025-07-03T09:34:42.088+0700] {processor.py:161} INFO - Started process (PID=94698) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:34:42.088+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T09:34:42.089+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:34:42.089+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:34:42.093+0700] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:34:42.128+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:34:42.127+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:34:42.130+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:34:42.130+0700] {dag.py:3954} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T09:34:42.135+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.048 seconds
+[2025-07-03T09:35:52.900+0700] {processor.py:161} INFO - Started process (PID=94992) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:35:52.900+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T09:35:52.900+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:35:52.900+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:35:52.904+0700] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:35:52.938+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:35:52.938+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:35:52.941+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:35:52.940+0700] {dag.py:3954} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T09:35:52.945+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.047 seconds
+[2025-07-03T09:37:15.304+0700] {processor.py:161} INFO - Started process (PID=95899) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:37:15.305+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T09:37:15.305+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:37:15.305+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:37:15.310+0700] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:37:15.343+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:37:15.343+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:37:15.346+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:37:15.346+0700] {dag.py:3954} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T09:37:15.351+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.048 seconds
+[2025-07-03T09:38:38.161+0700] {processor.py:161} INFO - Started process (PID=96272) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:38:38.161+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T09:38:38.161+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:38:38.161+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:38:38.166+0700] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:38:38.200+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:38:38.200+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:38:38.203+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:38:38.203+0700] {dag.py:3954} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T09:38:38.208+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.048 seconds
+[2025-07-03T09:40:00.925+0700] {processor.py:161} INFO - Started process (PID=96648) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:40:00.926+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T09:40:00.926+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:40:00.926+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:40:00.931+0700] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:40:00.966+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:40:00.966+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:40:00.969+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:40:00.969+0700] {dag.py:3954} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T09:40:00.974+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.050 seconds
+[2025-07-03T09:41:22.938+0700] {processor.py:161} INFO - Started process (PID=97113) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:41:22.939+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T09:41:22.940+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:41:22.940+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:41:22.945+0700] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:41:22.979+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:41:22.979+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:41:22.982+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:41:22.982+0700] {dag.py:3954} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T09:41:22.987+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.051 seconds
+[2025-07-03T09:42:43.206+0700] {processor.py:161} INFO - Started process (PID=97460) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:42:43.207+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T09:42:43.207+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:42:43.207+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:42:43.212+0700] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:42:43.250+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:42:43.250+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:42:43.253+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:42:43.253+0700] {dag.py:3954} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T09:42:43.258+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.053 seconds
+[2025-07-03T09:44:08.345+0700] {processor.py:161} INFO - Started process (PID=97937) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:44:08.345+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T09:44:08.346+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:44:08.346+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:44:08.351+0700] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:44:08.385+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:44:08.385+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:44:08.388+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:44:08.388+0700] {dag.py:3954} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T09:44:08.393+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.049 seconds
+[2025-07-03T09:45:30.499+0700] {processor.py:161} INFO - Started process (PID=98275) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:45:30.500+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T09:45:30.500+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:45:30.500+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:45:30.504+0700] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:45:30.538+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:45:30.538+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:45:30.541+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:45:30.541+0700] {dag.py:3954} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T09:45:30.546+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.048 seconds
+[2025-07-03T09:46:54.949+0700] {processor.py:161} INFO - Started process (PID=98613) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:46:54.950+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T09:46:54.950+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:46:54.950+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:46:54.954+0700] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T09:46:54.988+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:46:54.988+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:46:54.991+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:46:54.991+0700] {dag.py:3954} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T09:46:54.996+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.048 seconds
+[2025-07-03T11:47:22.796+0700] {processor.py:153} INFO - Started process (PID=70347) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T11:47:22.797+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T11:47:22.797+0700] {logging_mixin.py:137} INFO - [2025-07-03T11:47:22.797+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T11:47:22.810+0700] {processor.py:753} INFO - DAG(s) dict_keys(['example_sensors']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T11:47:23.022+0700] {logging_mixin.py:137} INFO - [2025-07-03T11:47:23.022+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T11:47:23.027+0700] {logging_mixin.py:137} INFO - [2025-07-03T11:47:23.027+0700] {dag.py:3452} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T11:47:23.032+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py took 0.236 seconds
+[2025-07-03T14:41:28.898+0700] {processor.py:153} INFO - Started process (PID=71343) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:41:28.899+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T14:41:28.899+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:41:28.899+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:41:28.911+0700] {processor.py:753} INFO - DAG(s) dict_keys(['example_sensors']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:41:29.124+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:41:29.124+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:41:29.129+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:41:29.129+0700] {dag.py:3452} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T14:41:29.134+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py took 0.236 seconds
+[2025-07-03T14:42:28.536+0700] {processor.py:153} INFO - Started process (PID=71387) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:42:28.537+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T14:42:28.537+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:42:28.537+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:42:28.550+0700] {processor.py:753} INFO - DAG(s) dict_keys(['example_sensors']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:42:28.762+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:42:28.762+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:42:28.766+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:42:28.766+0700] {dag.py:3452} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T14:42:28.771+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py took 0.235 seconds
+[2025-07-03T14:43:27.849+0700] {processor.py:153} INFO - Started process (PID=71459) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:43:27.849+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T14:43:27.849+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:43:27.849+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:43:27.861+0700] {processor.py:753} INFO - DAG(s) dict_keys(['example_sensors']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:43:28.067+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:43:28.067+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:43:28.071+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:43:28.071+0700] {dag.py:3452} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T14:43:28.076+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py took 0.227 seconds
+[2025-07-03T14:44:50.734+0700] {processor.py:153} INFO - Started process (PID=71522) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:44:50.734+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T14:44:50.734+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:44:50.734+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:44:50.746+0700] {processor.py:753} INFO - DAG(s) dict_keys(['example_sensors']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:44:50.953+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:44:50.953+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:44:50.957+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:44:50.957+0700] {dag.py:3452} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T14:44:50.962+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py took 0.229 seconds
+[2025-07-03T14:45:50.504+0700] {processor.py:153} INFO - Started process (PID=71571) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:45:50.505+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T14:45:50.505+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:45:50.505+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:45:50.519+0700] {processor.py:753} INFO - DAG(s) dict_keys(['example_sensors']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:45:50.731+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:45:50.731+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:45:50.735+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:45:50.735+0700] {dag.py:3452} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T14:45:50.740+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py took 0.236 seconds
+[2025-07-03T14:46:49.826+0700] {processor.py:153} INFO - Started process (PID=71628) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:46:49.826+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T14:46:49.826+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:46:49.826+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:46:49.838+0700] {processor.py:753} INFO - DAG(s) dict_keys(['example_sensors']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:46:50.045+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:46:50.045+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:46:50.050+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:46:50.050+0700] {dag.py:3452} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T14:46:50.054+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py took 0.229 seconds
+[2025-07-03T14:47:49.132+0700] {processor.py:153} INFO - Started process (PID=71674) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:47:49.132+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T14:47:49.132+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:47:49.132+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:47:49.145+0700] {processor.py:753} INFO - DAG(s) dict_keys(['example_sensors']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:47:49.357+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:47:49.357+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:47:49.362+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:47:49.361+0700] {dag.py:3452} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T14:47:49.366+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py took 0.235 seconds
+[2025-07-03T14:48:54.550+0700] {processor.py:153} INFO - Started process (PID=71719) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:48:54.551+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T14:48:54.551+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:48:54.551+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:48:54.573+0700] {processor.py:753} INFO - DAG(s) dict_keys(['example_sensors']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:48:54.775+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:48:54.775+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:48:54.779+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:48:54.779+0700] {dag.py:3452} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T14:48:54.784+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py took 0.234 seconds
+[2025-07-03T14:49:52.788+0700] {processor.py:153} INFO - Started process (PID=73047) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:49:52.789+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T14:49:52.789+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:49:52.789+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:49:52.812+0700] {processor.py:753} INFO - DAG(s) dict_keys(['example_sensors']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:49:53.022+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:49:53.022+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:49:53.026+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:49:53.026+0700] {dag.py:3452} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T14:49:53.031+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py took 0.243 seconds
+[2025-07-03T14:50:53.443+0700] {processor.py:153} INFO - Started process (PID=73303) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:50:53.443+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T14:50:53.444+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:50:53.444+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:50:53.467+0700] {processor.py:753} INFO - DAG(s) dict_keys(['example_sensors']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:50:53.684+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:50:53.684+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:50:53.689+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:50:53.689+0700] {dag.py:3452} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T14:50:53.693+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py took 0.251 seconds
+[2025-07-03T14:51:53.934+0700] {processor.py:153} INFO - Started process (PID=73555) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:51:53.935+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T14:51:53.935+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:51:53.935+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:51:53.959+0700] {processor.py:753} INFO - DAG(s) dict_keys(['example_sensors']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:51:54.172+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:51:54.172+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:51:54.177+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:51:54.177+0700] {dag.py:3452} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T14:51:54.182+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py took 0.247 seconds
+[2025-07-03T14:52:53.784+0700] {processor.py:153} INFO - Started process (PID=73808) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:52:53.784+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-07-03T14:52:53.784+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:52:53.784+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:52:53.806+0700] {processor.py:753} INFO - DAG(s) dict_keys(['example_sensors']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py
+[2025-07-03T14:52:54.008+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:52:54.008+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:52:54.013+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:52:54.012+0700] {dag.py:3452} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-07-03T14:52:54.017+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_sensors.py took 0.233 seconds

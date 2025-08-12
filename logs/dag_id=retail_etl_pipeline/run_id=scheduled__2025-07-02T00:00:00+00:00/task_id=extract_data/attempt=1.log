@@ -1,0 +1,20 @@
+[2025-07-03T14:53:18.799+0700] {taskinstance.py:1090} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: retail_etl_pipeline.extract_data scheduled__2025-07-02T00:00:00+00:00 [queued]>
+[2025-07-03T14:53:18.800+0700] {taskinstance.py:1090} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: retail_etl_pipeline.extract_data scheduled__2025-07-02T00:00:00+00:00 [queued]>
+[2025-07-03T14:53:18.800+0700] {taskinstance.py:1288} INFO - 
+--------------------------------------------------------------------------------
+[2025-07-03T14:53:18.800+0700] {taskinstance.py:1289} INFO - Starting attempt 1 of 2
+[2025-07-03T14:53:18.800+0700] {taskinstance.py:1290} INFO - 
+--------------------------------------------------------------------------------
+[2025-07-03T14:53:18.803+0700] {taskinstance.py:1309} INFO - Executing <Task(PythonOperator): extract_data> on 2025-07-02 00:00:00+00:00
+[2025-07-03T14:53:18.805+0700] {standard_task_runner.py:55} INFO - Started process 73905 to run task
+[2025-07-03T14:53:18.807+0700] {standard_task_runner.py:82} INFO - Running: ['airflow', 'tasks', 'run', 'retail_etl_pipeline', 'extract_data', 'scheduled__2025-07-02T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/etl_retail.py', '--cfg-path', '/var/folders/fn/c49kzmv522s0r4vv7pbcj0740000gn/T/tmp0bexlp0i']
+[2025-07-03T14:53:18.807+0700] {standard_task_runner.py:83} INFO - Job 3: Subtask extract_data
+[2025-07-03T14:53:18.821+0700] {task_command.py:389} INFO - Running <TaskInstance: retail_etl_pipeline.extract_data scheduled__2025-07-02T00:00:00+00:00 [running]> on host macbook-air-cua-bui-3.local
+[2025-07-03T14:53:18.832+0700] {taskinstance.py:1516} INFO - Exporting the following env vars:
+AIRFLOW_CTX_DAG_OWNER=airflow
+AIRFLOW_CTX_DAG_ID=retail_etl_pipeline
+AIRFLOW_CTX_TASK_ID=extract_data
+AIRFLOW_CTX_EXECUTION_DATE=2025-07-02T00:00:00+00:00
+AIRFLOW_CTX_TRY_NUMBER=1
+AIRFLOW_CTX_DAG_RUN_ID=scheduled__2025-07-02T00:00:00+00:00
+[2025-07-03T14:53:18.833+0700] {logging_mixin.py:137} INFO - 📁 Đang tạo thư mục raw tại: /Users/buinhathuy/airflow/dags/raw

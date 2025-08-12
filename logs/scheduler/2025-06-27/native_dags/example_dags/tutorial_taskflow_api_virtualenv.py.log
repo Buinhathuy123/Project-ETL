@@ -1,0 +1,21 @@
+[2025-06-27T09:44:08.673+0700] {processor.py:161} INFO - Started process (PID=91873) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-06-27T09:44:08.673+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py for tasks to queue
+[2025-06-27T09:44:08.673+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:44:08.673+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-06-27T09:44:08.685+0700] {processor.py:840} INFO - DAG(s) 'tutorial_taskflow_api_virtualenv' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-06-27T09:44:08.756+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:44:08.756+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-27T09:44:08.759+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:44:08.759+0700] {dag.py:3954} INFO - Setting next_dagrun for tutorial_taskflow_api_virtualenv to None, run_after=None
+[2025-06-27T09:44:08.764+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py took 0.093 seconds
+[2025-06-27T09:45:20.916+0700] {processor.py:161} INFO - Started process (PID=91964) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-06-27T09:45:20.916+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py for tasks to queue
+[2025-06-27T09:45:20.916+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:20.916+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-06-27T09:45:20.928+0700] {processor.py:840} INFO - DAG(s) 'tutorial_taskflow_api_virtualenv' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-06-27T09:45:20.997+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:20.997+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-27T09:45:21.000+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:21.000+0700] {dag.py:3954} INFO - Setting next_dagrun for tutorial_taskflow_api_virtualenv to None, run_after=None
+[2025-06-27T09:45:21.005+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py took 0.091 seconds
+[2025-06-27T09:46:02.741+0700] {processor.py:161} INFO - Started process (PID=92007) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-06-27T09:46:02.741+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py for tasks to queue
+[2025-06-27T09:46:02.742+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:46:02.741+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-06-27T09:46:02.753+0700] {processor.py:840} INFO - DAG(s) 'tutorial_taskflow_api_virtualenv' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py
+[2025-06-27T09:46:02.821+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:46:02.821+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-27T09:46:02.824+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:46:02.824+0700] {dag.py:3954} INFO - Setting next_dagrun for tutorial_taskflow_api_virtualenv to None, run_after=None
+[2025-06-27T09:46:02.829+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_taskflow_api_virtualenv.py took 0.090 seconds

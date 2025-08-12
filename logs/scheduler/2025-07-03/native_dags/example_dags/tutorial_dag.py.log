@@ -1,0 +1,161 @@
+[2025-07-03T09:34:19.836+0700] {processor.py:161} INFO - Started process (PID=94603) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:34:19.837+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T09:34:19.837+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:34:19.837+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:34:19.844+0700] {processor.py:840} INFO - DAG(s) 'tutorial_dag' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:34:19.873+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:34:19.873+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:34:19.875+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:34:19.875+0700] {dag.py:3954} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T09:34:19.898+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.063 seconds
+[2025-07-03T09:35:30.612+0700] {processor.py:161} INFO - Started process (PID=94899) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:35:30.613+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T09:35:30.613+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:35:30.613+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:35:30.620+0700] {processor.py:840} INFO - DAG(s) 'tutorial_dag' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:35:30.649+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:35:30.649+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:35:30.652+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:35:30.652+0700] {dag.py:3954} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T09:35:30.673+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.062 seconds
+[2025-07-03T09:36:53.062+0700] {processor.py:161} INFO - Started process (PID=95813) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:36:53.063+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T09:36:53.063+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:36:53.063+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:36:53.071+0700] {processor.py:840} INFO - DAG(s) 'tutorial_dag' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:36:53.100+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:36:53.100+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:36:53.103+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:36:53.103+0700] {dag.py:3954} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T09:36:53.124+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.064 seconds
+[2025-07-03T09:38:15.757+0700] {processor.py:161} INFO - Started process (PID=96152) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:38:15.758+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T09:38:15.759+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:38:15.759+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:38:15.766+0700] {processor.py:840} INFO - DAG(s) 'tutorial_dag' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:38:15.796+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:38:15.795+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:38:15.798+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:38:15.798+0700] {dag.py:3954} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T09:38:15.819+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.063 seconds
+[2025-07-03T09:39:38.945+0700] {processor.py:161} INFO - Started process (PID=96547) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:39:38.946+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T09:39:38.946+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:39:38.946+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:39:38.953+0700] {processor.py:840} INFO - DAG(s) 'tutorial_dag' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:39:38.982+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:39:38.982+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:39:38.985+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:39:38.985+0700] {dag.py:3954} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T09:39:39.006+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.062 seconds
+[2025-07-03T09:41:00.548+0700] {processor.py:161} INFO - Started process (PID=96954) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:41:00.549+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T09:41:00.549+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:41:00.549+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:41:00.556+0700] {processor.py:840} INFO - DAG(s) 'tutorial_dag' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:41:00.585+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:41:00.585+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:41:00.588+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:41:00.588+0700] {dag.py:3954} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T09:41:00.609+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.063 seconds
+[2025-07-03T09:42:21.051+0700] {processor.py:161} INFO - Started process (PID=97372) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:42:21.052+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T09:42:21.052+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:42:21.052+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:42:21.060+0700] {processor.py:840} INFO - DAG(s) 'tutorial_dag' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:42:21.089+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:42:21.088+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:42:21.091+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:42:21.091+0700] {dag.py:3954} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T09:42:21.112+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.062 seconds
+[2025-07-03T09:43:04.618+0700] {processor.py:161} INFO - Started process (PID=97546) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:43:04.618+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T09:43:04.619+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:43:04.618+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:43:04.626+0700] {processor.py:840} INFO - DAG(s) 'tutorial_dag' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:43:04.656+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:43:04.656+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:43:04.659+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:43:04.659+0700] {dag.py:3954} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T09:43:04.680+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.064 seconds
+[2025-07-03T09:44:26.777+0700] {processor.py:161} INFO - Started process (PID=98014) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:44:26.777+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T09:44:26.777+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:44:26.777+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:44:26.785+0700] {processor.py:840} INFO - DAG(s) 'tutorial_dag' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:44:26.814+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:44:26.814+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:44:26.817+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:44:26.817+0700] {dag.py:3954} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T09:44:26.839+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.063 seconds
+[2025-07-03T09:45:51.748+0700] {processor.py:161} INFO - Started process (PID=98361) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:45:51.748+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T09:45:51.749+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:45:51.749+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:45:51.757+0700] {processor.py:840} INFO - DAG(s) 'tutorial_dag' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T09:45:51.785+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:45:51.785+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:45:51.788+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:45:51.788+0700] {dag.py:3954} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T09:45:51.809+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.063 seconds
+[2025-07-03T11:47:03.509+0700] {processor.py:153} INFO - Started process (PID=70230) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T11:47:03.510+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T11:47:03.510+0700] {logging_mixin.py:137} INFO - [2025-07-03T11:47:03.510+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T11:47:03.520+0700] {processor.py:753} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T11:47:03.714+0700] {logging_mixin.py:137} INFO - [2025-07-03T11:47:03.714+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T11:47:03.718+0700] {logging_mixin.py:137} INFO - [2025-07-03T11:47:03.718+0700] {dag.py:3452} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T11:47:03.724+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py took 0.215 seconds
+[2025-07-03T14:41:09.669+0700] {processor.py:153} INFO - Started process (PID=71319) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:41:09.670+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T14:41:09.670+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:41:09.670+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:41:09.679+0700] {processor.py:753} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:41:09.846+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:41:09.846+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:41:09.866+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:41:09.866+0700] {dag.py:3452} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T14:41:09.871+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py took 0.203 seconds
+[2025-07-03T14:42:09.259+0700] {processor.py:153} INFO - Started process (PID=71372) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:42:09.259+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T14:42:09.259+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:42:09.259+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:42:09.273+0700] {processor.py:753} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:42:09.449+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:42:09.449+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:42:09.470+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:42:09.470+0700] {dag.py:3452} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T14:42:09.475+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py took 0.216 seconds
+[2025-07-03T14:43:08.593+0700] {processor.py:153} INFO - Started process (PID=71445) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:43:08.593+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T14:43:08.594+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:43:08.594+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:43:08.605+0700] {processor.py:753} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:43:08.785+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:43:08.785+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:43:08.810+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:43:08.810+0700] {dag.py:3452} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T14:43:08.815+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py took 0.222 seconds
+[2025-07-03T14:44:31.587+0700] {processor.py:153} INFO - Started process (PID=71508) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:44:31.587+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T14:44:31.587+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:44:31.587+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:44:31.597+0700] {processor.py:753} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:44:31.764+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:44:31.764+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:44:31.785+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:44:31.785+0700] {dag.py:3452} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T14:44:31.789+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py took 0.203 seconds
+[2025-07-03T14:45:31.372+0700] {processor.py:153} INFO - Started process (PID=71557) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:45:31.372+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T14:45:31.373+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:45:31.373+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:45:31.383+0700] {processor.py:753} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:45:31.562+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:45:31.562+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:45:31.584+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:45:31.584+0700] {dag.py:3452} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T14:45:31.589+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py took 0.217 seconds
+[2025-07-03T14:46:30.606+0700] {processor.py:153} INFO - Started process (PID=71601) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:46:30.606+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T14:46:30.607+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:46:30.607+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:46:30.616+0700] {processor.py:753} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:46:30.787+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:46:30.786+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:46:30.808+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:46:30.808+0700] {dag.py:3452} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T14:46:30.812+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py took 0.207 seconds
+[2025-07-03T14:47:29.739+0700] {processor.py:153} INFO - Started process (PID=71659) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:47:29.739+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T14:47:29.739+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:47:29.739+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:47:29.750+0700] {processor.py:753} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:47:29.935+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:47:29.935+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:47:29.959+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:47:29.959+0700] {dag.py:3452} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T14:47:29.964+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py took 0.226 seconds
+[2025-07-03T14:48:34.630+0700] {processor.py:153} INFO - Started process (PID=71704) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:48:34.631+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T14:48:34.631+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:48:34.631+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:48:34.642+0700] {processor.py:753} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:48:34.836+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:48:34.836+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:48:34.841+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:48:34.841+0700] {dag.py:3452} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T14:48:34.846+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py took 0.216 seconds
+[2025-07-03T14:49:33.412+0700] {processor.py:153} INFO - Started process (PID=72963) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:49:33.413+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T14:49:33.413+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:49:33.413+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:49:33.424+0700] {processor.py:753} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:49:33.616+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:49:33.616+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:49:33.621+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:49:33.621+0700] {dag.py:3452} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T14:49:33.626+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py took 0.214 seconds
+[2025-07-03T14:50:33.429+0700] {processor.py:153} INFO - Started process (PID=73226) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:50:33.430+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T14:50:33.430+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:50:33.430+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:50:33.440+0700] {processor.py:753} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:50:33.628+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:50:33.628+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:50:33.633+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:50:33.633+0700] {dag.py:3452} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T14:50:33.637+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py took 0.209 seconds
+[2025-07-03T14:51:34.201+0700] {processor.py:153} INFO - Started process (PID=73478) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:51:34.202+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T14:51:34.203+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:51:34.203+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:51:34.213+0700] {processor.py:753} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:51:34.401+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:51:34.401+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:51:34.406+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:51:34.406+0700] {dag.py:3452} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T14:51:34.411+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py took 0.210 seconds
+[2025-07-03T14:52:34.576+0700] {processor.py:153} INFO - Started process (PID=73730) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:52:34.576+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-07-03T14:52:34.576+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:52:34.576+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:52:34.587+0700] {processor.py:753} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-07-03T14:52:34.786+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:52:34.786+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:52:34.791+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:52:34.791+0700] {dag.py:3452} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-07-03T14:52:34.796+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/tutorial_dag.py took 0.220 seconds

@@ -1,0 +1,382 @@
+[2025-06-22T18:29:21.609+0700] {processor.py:161} INFO - Started process (PID=47428) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:29:21.609+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:29:21.610+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:21.610+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:29:21.620+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:29:21.689+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:21.689+0700] {override.py:1829} INFO - Created Permission View: can edit on DAG:example_xcom
+[2025-06-22T18:29:21.691+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:21.691+0700] {override.py:1829} INFO - Created Permission View: can delete on DAG:example_xcom
+[2025-06-22T18:29:21.693+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:21.693+0700] {override.py:1829} INFO - Created Permission View: can read on DAG:example_xcom
+[2025-06-22T18:29:21.693+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:21.693+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:29:21.695+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:21.695+0700] {dag.py:3118} INFO - Creating ORM DAG for example_xcom
+[2025-06-22T18:29:21.697+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:21.697+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:29:21.702+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.094 seconds
+[2025-06-22T18:35:36.327+0700] {processor.py:161} INFO - Started process (PID=47537) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:35:36.327+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:35:36.328+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:35:36.328+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:35:36.339+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:35:36.368+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:35:36.368+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:35:36.389+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:35:36.389+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:35:36.394+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.069 seconds
+[2025-06-22T18:36:47.941+0700] {processor.py:161} INFO - Started process (PID=47602) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:36:47.942+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:36:47.942+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:36:47.942+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:36:47.954+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:36:47.984+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:36:47.984+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:36:48.006+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:36:48.006+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:36:48.012+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.072 seconds
+[2025-06-22T18:41:26.801+0700] {processor.py:161} INFO - Started process (PID=47804) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:41:26.802+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:41:26.802+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:41:26.802+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:41:26.813+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:41:26.843+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:41:26.843+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:41:26.864+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:41:26.864+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:41:26.869+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.070 seconds
+[2025-06-22T18:42:38.388+0700] {processor.py:161} INFO - Started process (PID=47862) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:42:38.388+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:42:38.388+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:42:38.388+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:42:38.399+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:42:38.429+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:42:38.429+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:42:38.449+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:42:38.449+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:42:38.454+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.067 seconds
+[2025-06-22T18:44:00.465+0700] {processor.py:161} INFO - Started process (PID=47925) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:44:00.466+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:44:00.466+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:44:00.466+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:44:00.477+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:44:00.507+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:44:00.507+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:44:00.527+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:44:00.527+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:44:00.533+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-06-22T18:45:24.001+0700] {processor.py:161} INFO - Started process (PID=47992) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:45:24.001+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:45:24.001+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:45:24.001+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:45:24.012+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:45:24.041+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:45:24.041+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:45:24.061+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:45:24.061+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:45:24.066+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.066 seconds
+[2025-06-22T18:46:45.997+0700] {processor.py:161} INFO - Started process (PID=48052) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:46:45.997+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:46:45.997+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:46:45.997+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:46:46.008+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:46:46.037+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:46:46.037+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:46:46.057+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:46:46.057+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:46:46.062+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.066 seconds
+[2025-06-22T18:48:05.039+0700] {processor.py:161} INFO - Started process (PID=48112) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:48:05.039+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:48:05.039+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:48:05.039+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:48:05.050+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:48:05.079+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:48:05.079+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:48:05.099+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:48:05.099+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:48:05.104+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.067 seconds
+[2025-06-22T18:49:24.965+0700] {processor.py:161} INFO - Started process (PID=48188) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:49:24.965+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:49:24.966+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:49:24.966+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:49:24.976+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:49:25.005+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:49:25.005+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:49:25.025+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:49:25.025+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:49:25.030+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.066 seconds
+[2025-06-22T18:50:49.772+0700] {processor.py:161} INFO - Started process (PID=48254) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:50:49.772+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:50:49.772+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:50:49.772+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:50:49.783+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:50:49.811+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:50:49.811+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:50:49.831+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:50:49.831+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:50:49.836+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.065 seconds
+[2025-06-22T18:52:12.211+0700] {processor.py:161} INFO - Started process (PID=48331) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:52:12.211+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:52:12.211+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:52:12.211+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:52:12.222+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:52:12.251+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:52:12.250+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:52:12.270+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:52:12.270+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:52:12.275+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.065 seconds
+[2025-06-22T18:53:31.142+0700] {processor.py:161} INFO - Started process (PID=48390) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:53:31.143+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:53:31.143+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:53:31.143+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:53:31.153+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:53:31.182+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:53:31.182+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:53:31.202+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:53:31.202+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:53:31.207+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.066 seconds
+[2025-06-22T18:54:54.466+0700] {processor.py:161} INFO - Started process (PID=48465) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:54:54.466+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:54:54.466+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:54:54.466+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:54:54.477+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:54:54.505+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:54:54.505+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:54:54.525+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:54:54.525+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:54:54.530+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.065 seconds
+[2025-06-22T18:56:12.291+0700] {processor.py:161} INFO - Started process (PID=48524) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:56:12.291+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:56:12.292+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:56:12.292+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:56:12.302+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:56:12.331+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:56:12.331+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:56:12.350+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:56:12.350+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:56:12.355+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.065 seconds
+[2025-06-22T18:57:37.020+0700] {processor.py:161} INFO - Started process (PID=48585) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:57:37.021+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:57:37.021+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:57:37.021+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:57:37.031+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:57:37.060+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:57:37.060+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:57:37.080+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:57:37.080+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:57:37.084+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.065 seconds
+[2025-06-22T18:59:00.234+0700] {processor.py:161} INFO - Started process (PID=48648) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:59:00.235+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T18:59:00.235+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:59:00.235+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:59:00.245+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T18:59:00.274+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:59:00.274+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:59:00.294+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:59:00.294+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T18:59:00.299+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.065 seconds
+[2025-06-22T19:00:20.089+0700] {processor.py:161} INFO - Started process (PID=48712) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:00:20.089+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:00:20.089+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:00:20.089+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:00:20.100+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:00:20.129+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:00:20.128+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:00:20.148+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:00:20.148+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:00:20.153+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.065 seconds
+[2025-06-22T19:01:39.333+0700] {processor.py:161} INFO - Started process (PID=48772) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:01:39.334+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:01:39.334+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:01:39.334+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:01:39.344+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:01:39.373+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:01:39.373+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:01:39.392+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:01:39.392+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:01:39.397+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.065 seconds
+[2025-06-22T19:03:02.546+0700] {processor.py:161} INFO - Started process (PID=48835) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:03:02.546+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:03:02.547+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:03:02.546+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:03:02.557+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:03:02.586+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:03:02.586+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:03:02.605+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:03:02.605+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:03:02.610+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.065 seconds
+[2025-06-22T19:04:22.696+0700] {processor.py:161} INFO - Started process (PID=48894) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:04:22.696+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:04:22.697+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:04:22.697+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:04:22.707+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:04:22.736+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:04:22.736+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:04:22.755+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:04:22.755+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:04:22.760+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.065 seconds
+[2025-06-22T19:06:55.410+0700] {processor.py:161} INFO - Started process (PID=48963) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:06:55.410+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:06:55.410+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:06:55.410+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:06:55.421+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:06:55.450+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:06:55.450+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:06:55.470+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:06:55.470+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:06:55.476+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.067 seconds
+[2025-06-22T19:08:16.755+0700] {processor.py:161} INFO - Started process (PID=49047) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:08:16.755+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:08:16.755+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:08:16.755+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:08:16.766+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:08:16.795+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:08:16.795+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:08:16.815+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:08:16.815+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:08:16.820+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.066 seconds
+[2025-06-22T19:09:33.589+0700] {processor.py:161} INFO - Started process (PID=49592) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:09:33.589+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:09:33.589+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:09:33.589+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:09:33.600+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:09:33.630+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:09:33.630+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:09:33.651+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:09:33.651+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:09:33.656+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-06-22T19:10:54.566+0700] {processor.py:161} INFO - Started process (PID=49652) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:10:54.566+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:10:54.566+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:10:54.566+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:10:54.577+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:10:54.606+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:10:54.606+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:10:54.626+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:10:54.626+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:10:54.632+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.067 seconds
+[2025-06-22T19:12:13.992+0700] {processor.py:161} INFO - Started process (PID=49734) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:12:13.992+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:12:13.992+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:12:13.992+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:12:14.003+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:12:14.032+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:12:14.032+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:12:14.052+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:12:14.052+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:12:14.057+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.066 seconds
+[2025-06-22T19:13:34.260+0700] {processor.py:161} INFO - Started process (PID=49954) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:13:34.260+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:13:34.261+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:13:34.261+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:13:34.272+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:13:34.302+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:13:34.302+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:13:34.322+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:13:34.322+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:13:34.327+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.069 seconds
+[2025-06-22T19:14:54.465+0700] {processor.py:161} INFO - Started process (PID=50178) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:14:54.466+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:14:54.466+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:14:54.466+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:14:54.477+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:14:54.506+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:14:54.506+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:14:54.526+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:14:54.526+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:14:54.531+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-06-22T19:16:15.584+0700] {processor.py:161} INFO - Started process (PID=50253) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:16:15.584+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:16:15.584+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:16:15.584+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:16:15.595+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:16:15.625+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:16:15.625+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:16:15.646+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:16:15.646+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:16:15.651+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-06-22T19:17:33.512+0700] {processor.py:161} INFO - Started process (PID=50315) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:17:33.512+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:17:33.512+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:17:33.512+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:17:33.523+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:17:33.553+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:17:33.553+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:17:33.573+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:17:33.573+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:17:33.578+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.067 seconds
+[2025-06-22T19:18:50.690+0700] {processor.py:161} INFO - Started process (PID=50374) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:18:50.690+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:18:50.690+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:18:50.690+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:18:50.701+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:18:50.731+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:18:50.731+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:18:50.751+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:18:50.751+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:18:50.756+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.067 seconds
+[2025-06-22T19:20:07.518+0700] {processor.py:161} INFO - Started process (PID=50439) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:20:07.518+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:20:07.518+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:20:07.518+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:20:07.529+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:20:07.558+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:20:07.558+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:20:07.578+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:20:07.578+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:20:07.583+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.066 seconds
+[2025-06-22T19:21:25.227+0700] {processor.py:161} INFO - Started process (PID=50501) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:21:25.227+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:21:25.227+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:21:25.227+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:21:25.238+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:21:25.267+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:21:25.267+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:21:25.287+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:21:25.287+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:21:25.292+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.067 seconds
+[2025-06-22T19:22:46.459+0700] {processor.py:161} INFO - Started process (PID=50646) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:22:46.460+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:22:46.461+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:22:46.461+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:22:46.472+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:22:46.501+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:22:46.501+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:22:46.521+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:22:46.521+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:22:46.526+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-06-22T19:24:08.475+0700] {processor.py:161} INFO - Started process (PID=50905) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:24:08.476+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:24:08.476+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:24:08.476+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:24:08.487+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:24:08.517+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:24:08.517+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:24:08.537+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:24:08.537+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:24:08.542+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-06-22T19:26:51.280+0700] {processor.py:161} INFO - Started process (PID=51391) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:26:51.281+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:26:51.281+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:26:51.281+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:26:51.292+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:26:51.361+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:26:51.360+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:26:51.365+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:26:51.365+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:26:51.370+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.091 seconds
+[2025-06-22T19:28:03.169+0700] {processor.py:161} INFO - Started process (PID=51500) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:28:03.170+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:28:03.170+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:28:03.170+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:28:03.181+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:28:03.210+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:28:03.210+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:28:03.230+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:28:03.230+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:28:03.235+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.067 seconds
+[2025-06-22T19:29:24.574+0700] {processor.py:161} INFO - Started process (PID=51627) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:29:24.574+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:29:24.574+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:29:24.574+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:29:24.585+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:29:24.616+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:29:24.616+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:29:24.637+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:29:24.637+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:29:24.642+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.069 seconds
+[2025-06-22T19:30:45.105+0700] {processor.py:161} INFO - Started process (PID=52484) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:30:45.105+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:30:45.106+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:30:45.105+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:30:45.118+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:30:45.150+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:30:45.150+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:30:45.175+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:30:45.175+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:30:45.180+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.077 seconds
+[2025-06-22T19:32:06.307+0700] {processor.py:161} INFO - Started process (PID=52735) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:32:06.308+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:32:06.308+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:32:06.308+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:32:06.319+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:32:06.349+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:32:06.349+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:32:06.370+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:32:06.370+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:32:06.375+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-06-22T19:33:28.344+0700] {processor.py:161} INFO - Started process (PID=53009) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:33:28.345+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:33:28.345+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:33:28.345+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:33:28.356+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:33:28.386+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:33:28.386+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:33:28.406+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:33:28.406+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:33:28.411+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-06-22T19:34:50.033+0700] {processor.py:161} INFO - Started process (PID=53440) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:34:50.034+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:34:50.035+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:34:50.034+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:34:50.046+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:34:50.075+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:34:50.075+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:34:50.095+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:34:50.095+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:34:50.100+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-06-22T19:36:08.890+0700] {processor.py:161} INFO - Started process (PID=53878) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:36:08.892+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:36:08.892+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:36:08.892+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:36:08.903+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:36:08.933+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:36:08.933+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:36:08.954+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:36:08.954+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:36:08.959+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.070 seconds
+[2025-06-22T19:44:33.142+0700] {processor.py:161} INFO - Started process (PID=54315) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:44:33.142+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:44:33.142+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:44:33.142+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:44:33.153+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:44:33.223+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:44:33.223+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:44:33.227+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:44:33.227+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:44:33.233+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.093 seconds
+[2025-06-22T19:45:56.973+0700] {processor.py:161} INFO - Started process (PID=54399) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:45:56.973+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:45:56.973+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:45:56.973+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:45:56.984+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:45:57.013+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:45:57.013+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:45:57.033+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:45:57.033+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:45:57.038+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.067 seconds
+[2025-06-22T19:47:09.517+0700] {processor.py:161} INFO - Started process (PID=54453) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:47:09.517+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:47:09.517+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:47:09.517+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:47:09.528+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:47:09.559+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:47:09.559+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:47:09.580+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:47:09.580+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:47:09.586+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.070 seconds
+[2025-06-22T19:48:34.718+0700] {processor.py:161} INFO - Started process (PID=54530) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:48:34.719+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:48:34.719+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:48:34.719+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:48:34.730+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:48:34.760+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:48:34.760+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:48:34.780+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:48:34.780+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:48:34.786+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.069 seconds
+[2025-06-22T19:49:57.640+0700] {processor.py:161} INFO - Started process (PID=54600) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:49:57.641+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:49:57.641+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:49:57.641+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:49:57.652+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:49:57.681+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:49:57.681+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:49:57.702+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:49:57.702+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:49:57.707+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-06-22T19:51:22.059+0700] {processor.py:161} INFO - Started process (PID=54683) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:51:22.060+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:51:22.060+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:51:22.060+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:51:22.071+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:51:22.101+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:51:22.101+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:51:22.121+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:51:22.121+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:51:22.127+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds
+[2025-06-22T19:52:34.255+0700] {processor.py:161} INFO - Started process (PID=55451) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:52:34.256+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:52:34.256+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:52:34.256+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:52:34.267+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:52:34.297+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:52:34.296+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:52:34.317+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:52:34.317+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:52:34.323+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.069 seconds
+[2025-06-22T19:53:57.345+0700] {processor.py:161} INFO - Started process (PID=56527) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:53:57.346+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:53:57.346+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:53:57.346+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:53:57.358+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:53:57.389+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:53:57.388+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:53:57.410+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:53:57.410+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:53:57.416+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.073 seconds
+[2025-06-22T19:55:21.210+0700] {processor.py:161} INFO - Started process (PID=56959) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:55:21.211+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:55:21.211+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:55:21.211+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:55:21.222+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:55:21.252+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:55:21.252+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:55:21.273+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:55:21.273+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:55:21.278+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.069 seconds
+[2025-06-22T19:56:42.958+0700] {processor.py:161} INFO - Started process (PID=57211) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:56:42.959+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:56:42.960+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:56:42.959+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:56:42.971+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:56:43.000+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:56:43.000+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:56:43.020+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:56:43.020+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:56:43.026+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.069 seconds
+[2025-06-22T19:58:06.148+0700] {processor.py:161} INFO - Started process (PID=57470) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:58:06.148+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-06-22T19:58:06.148+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:58:06.148+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:58:06.160+0700] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-06-22T19:58:06.189+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:58:06.189+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:58:06.209+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:58:06.209+0700] {dag.py:3954} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-06-22T19:58:06.215+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.068 seconds

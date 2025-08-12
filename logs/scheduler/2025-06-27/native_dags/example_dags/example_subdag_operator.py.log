@@ -1,0 +1,24 @@
+[2025-06-27T09:44:25.292+0700] {processor.py:161} INFO - Started process (PID=91899) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-06-27T09:44:25.293+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2025-06-27T09:44:25.293+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:44:25.293+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-06-27T09:44:25.321+0700] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-06-27T09:44:25.330+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:44:25.330+0700] {dag.py:3096} INFO - Sync 3 DAGs
+[2025-06-27T09:44:25.335+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:44:25.335+0700] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2025-06-27T09:44:25.336+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:44:25.336+0700] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2025-06-27T09:44:25.336+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:44:25.336+0700] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2025-06-27T09:44:25.337+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:44:25.337+0700] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-06-27T09:44:25.338+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:44:25.338+0700] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2025-06-27T09:44:25.338+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:44:25.338+0700] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2025-06-27T09:44:25.342+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py took 0.050 seconds
+[2025-06-27T09:45:37.634+0700] {processor.py:161} INFO - Started process (PID=91977) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-06-27T09:45:37.635+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2025-06-27T09:45:37.635+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:37.635+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-06-27T09:45:37.662+0700] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py
+[2025-06-27T09:45:37.672+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:37.672+0700] {dag.py:3096} INFO - Sync 3 DAGs
+[2025-06-27T09:45:37.676+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:37.676+0700] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2025-06-27T09:45:37.677+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:37.677+0700] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2025-06-27T09:45:37.677+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:37.677+0700] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2025-06-27T09:45:37.679+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:37.679+0700] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-06-27T09:45:37.680+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:37.680+0700] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2025-06-27T09:45:37.680+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:37.680+0700] {dag.py:3954} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2025-06-27T09:45:37.683+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_subdag_operator.py took 0.050 seconds

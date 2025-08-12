@@ -1,0 +1,15 @@
+[2025-06-27T09:44:05.541+0700] {processor.py:161} INFO - Started process (PID=91868) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py
+[2025-06-27T09:44:05.541+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py for tasks to queue
+[2025-06-27T09:44:05.541+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:44:05.541+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py
+[2025-06-27T09:44:05.542+0700] {processor.py:842} WARNING - No viable dags retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py
+[2025-06-27T09:44:05.566+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py took 0.026 seconds
+[2025-06-27T09:45:17.879+0700] {processor.py:161} INFO - Started process (PID=91962) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py
+[2025-06-27T09:45:17.879+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py for tasks to queue
+[2025-06-27T09:45:17.879+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:45:17.879+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py
+[2025-06-27T09:45:17.880+0700] {processor.py:842} WARNING - No viable dags retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py
+[2025-06-27T09:45:17.904+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py took 0.027 seconds
+[2025-06-27T09:46:00.561+0700] {processor.py:161} INFO - Started process (PID=92002) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py
+[2025-06-27T09:46:00.561+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py for tasks to queue
+[2025-06-27T09:46:00.562+0700] {logging_mixin.py:188} INFO - [2025-06-27T09:46:00.561+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py
+[2025-06-27T09:46:00.562+0700] {processor.py:842} WARNING - No viable dags retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py
+[2025-06-27T09:46:00.586+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/plugins/event_listener.py took 0.027 seconds

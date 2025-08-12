@@ -1,0 +1,382 @@
+[2025-06-22T18:29:28.741+0700] {processor.py:161} INFO - Started process (PID=47433) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:29:28.741+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:29:28.741+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:28.741+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:29:28.744+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:29:28.813+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:28.813+0700] {override.py:1829} INFO - Created Permission View: can delete on DAG:example_task_group
+[2025-06-22T18:29:28.815+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:28.815+0700] {override.py:1829} INFO - Created Permission View: can read on DAG:example_task_group
+[2025-06-22T18:29:28.817+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:28.817+0700] {override.py:1829} INFO - Created Permission View: can edit on DAG:example_task_group
+[2025-06-22T18:29:28.817+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:28.817+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:29:28.820+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:28.820+0700] {dag.py:3118} INFO - Creating ORM DAG for example_task_group
+[2025-06-22T18:29:28.822+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:29:28.822+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:29:28.826+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.086 seconds
+[2025-06-22T18:35:43.452+0700] {processor.py:161} INFO - Started process (PID=47552) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:35:43.453+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:35:43.453+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:35:43.453+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:35:43.456+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:35:43.485+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:35:43.485+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:35:43.490+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:35:43.490+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:35:43.495+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T18:36:54.417+0700] {processor.py:161} INFO - Started process (PID=47607) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:36:54.418+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:36:54.419+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:36:54.419+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:36:54.421+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:36:54.452+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:36:54.452+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:36:54.456+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:36:54.456+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:36:54.461+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.045 seconds
+[2025-06-22T18:41:33.945+0700] {processor.py:161} INFO - Started process (PID=47810) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:41:33.947+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:41:33.947+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:41:33.947+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:41:33.949+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:41:33.980+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:41:33.980+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:41:33.984+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:41:33.984+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:41:33.989+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.045 seconds
+[2025-06-22T18:42:44.833+0700] {processor.py:161} INFO - Started process (PID=47867) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:42:44.833+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:42:44.833+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:42:44.833+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:42:44.835+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:42:44.866+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:42:44.866+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:42:44.871+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:42:44.871+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:42:44.876+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T18:44:07.591+0700] {processor.py:161} INFO - Started process (PID=47930) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:44:07.591+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:44:07.591+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:44:07.591+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:44:07.594+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:44:07.624+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:44:07.624+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:44:07.628+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:44:07.628+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:44:07.633+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T18:45:30.572+0700] {processor.py:161} INFO - Started process (PID=47997) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:45:30.573+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:45:30.573+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:45:30.573+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:45:30.575+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:45:30.606+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:45:30.606+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:45:30.610+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:45:30.610+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:45:30.615+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T18:46:53.118+0700] {processor.py:161} INFO - Started process (PID=48058) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:46:53.119+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:46:53.119+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:46:53.119+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:46:53.121+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:46:53.151+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:46:53.151+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:46:53.156+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:46:53.156+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:46:53.161+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T18:48:12.014+0700] {processor.py:161} INFO - Started process (PID=48117) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:48:12.014+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:48:12.014+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:48:12.014+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:48:12.017+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:48:12.046+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:48:12.046+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:48:12.051+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:48:12.051+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:48:12.056+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T18:49:32.130+0700] {processor.py:161} INFO - Started process (PID=48196) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:49:32.130+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:49:32.131+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:49:32.131+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:49:32.133+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:49:32.162+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:49:32.162+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:49:32.167+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:49:32.167+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:49:32.172+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T18:50:56.438+0700] {processor.py:161} INFO - Started process (PID=48259) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:50:56.439+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:50:56.439+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:50:56.439+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:50:56.441+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:50:56.471+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:50:56.471+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:50:56.475+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:50:56.475+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:50:56.480+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T18:52:19.401+0700] {processor.py:161} INFO - Started process (PID=48336) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:52:19.401+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:52:19.401+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:52:19.401+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:52:19.404+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:52:19.433+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:52:19.433+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:52:19.438+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:52:19.438+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:52:19.442+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T18:53:38.048+0700] {processor.py:161} INFO - Started process (PID=48395) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:53:38.048+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:53:38.048+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:53:38.048+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:53:38.051+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:53:38.080+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:53:38.080+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:53:38.084+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:53:38.084+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:53:38.089+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T18:55:01.535+0700] {processor.py:161} INFO - Started process (PID=48470) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:55:01.536+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:55:01.536+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:55:01.536+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:55:01.538+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:55:01.568+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:55:01.567+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:55:01.572+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:55:01.572+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:55:01.577+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T18:56:19.886+0700] {processor.py:161} INFO - Started process (PID=48529) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:56:19.886+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:56:19.886+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:56:19.886+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:56:19.889+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:56:19.918+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:56:19.918+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:56:19.922+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:56:19.922+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:56:19.927+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.042 seconds
+[2025-06-22T18:57:43.653+0700] {processor.py:161} INFO - Started process (PID=48590) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:57:43.653+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:57:43.653+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:57:43.653+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:57:43.656+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:57:43.685+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:57:43.685+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:57:43.689+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:57:43.689+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:57:43.694+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T18:59:07.361+0700] {processor.py:161} INFO - Started process (PID=48653) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:59:07.362+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T18:59:07.362+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:59:07.362+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:59:07.364+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T18:59:07.394+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:59:07.394+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T18:59:07.398+0700] {logging_mixin.py:188} INFO - [2025-06-22T18:59:07.398+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T18:59:07.403+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T19:00:26.140+0700] {processor.py:161} INFO - Started process (PID=48717) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:00:26.141+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:00:26.141+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:00:26.141+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:00:26.143+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:00:26.173+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:00:26.173+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:00:26.177+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:00:26.177+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:00:26.182+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T19:01:45.804+0700] {processor.py:161} INFO - Started process (PID=48777) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:01:45.805+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:01:45.805+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:01:45.805+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:01:45.807+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:01:45.837+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:01:45.837+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:01:45.841+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:01:45.841+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:01:45.846+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T19:03:09.423+0700] {processor.py:161} INFO - Started process (PID=48840) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:03:09.424+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:03:09.424+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:03:09.424+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:03:09.426+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:03:09.456+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:03:09.456+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:03:09.460+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:03:09.460+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:03:09.465+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T19:04:29.020+0700] {processor.py:161} INFO - Started process (PID=48901) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:04:29.021+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:04:29.021+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:04:29.021+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:04:29.023+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:04:29.053+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:04:29.053+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:04:29.057+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:04:29.057+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:04:29.062+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T19:07:01.773+0700] {processor.py:161} INFO - Started process (PID=48981) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:07:01.773+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:07:01.773+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:07:01.773+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:07:01.776+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:07:01.806+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:07:01.806+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:07:01.811+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:07:01.811+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:07:01.816+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T19:08:23.348+0700] {processor.py:161} INFO - Started process (PID=49052) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:08:23.348+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:08:23.348+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:08:23.348+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:08:23.350+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:08:23.380+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:08:23.380+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:08:23.385+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:08:23.385+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:08:23.390+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T19:09:40.771+0700] {processor.py:161} INFO - Started process (PID=49597) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:09:40.771+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:09:40.771+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:09:40.771+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:09:40.774+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:09:40.806+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:09:40.806+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:09:40.811+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:09:40.811+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:09:40.816+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.047 seconds
+[2025-06-22T19:11:01.040+0700] {processor.py:161} INFO - Started process (PID=49657) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:11:01.040+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:11:01.040+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:11:01.040+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:11:01.043+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:11:01.073+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:11:01.073+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:11:01.078+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:11:01.078+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:11:01.083+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T19:12:20.882+0700] {processor.py:161} INFO - Started process (PID=49740) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:12:20.883+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:12:20.883+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:12:20.883+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:12:20.885+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:12:20.915+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:12:20.915+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:12:20.920+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:12:20.919+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:12:20.924+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.043 seconds
+[2025-06-22T19:13:40.689+0700] {processor.py:161} INFO - Started process (PID=49971) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:13:40.690+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:13:40.690+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:13:40.690+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:13:40.693+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:13:40.722+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:13:40.722+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:13:40.727+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:13:40.727+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:13:40.732+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T19:15:01.603+0700] {processor.py:161} INFO - Started process (PID=50190) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:15:01.603+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:15:01.603+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:15:01.603+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:15:01.606+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:15:01.636+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:15:01.636+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:15:01.640+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:15:01.640+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:15:01.645+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T19:16:21.912+0700] {processor.py:161} INFO - Started process (PID=50258) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:16:21.912+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:16:21.912+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:16:21.912+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:16:21.915+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:16:21.946+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:16:21.946+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:16:21.950+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:16:21.950+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:16:21.956+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.045 seconds
+[2025-06-22T19:17:40.637+0700] {processor.py:161} INFO - Started process (PID=50320) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:17:40.637+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:17:40.637+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:17:40.637+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:17:40.640+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:17:40.670+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:17:40.670+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:17:40.675+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:17:40.675+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:17:40.680+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T19:18:57.284+0700] {processor.py:161} INFO - Started process (PID=50379) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:18:57.284+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:18:57.284+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:18:57.284+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:18:57.287+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:18:57.317+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:18:57.317+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:18:57.322+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:18:57.322+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:18:57.327+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T19:20:13.613+0700] {processor.py:161} INFO - Started process (PID=50444) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:20:13.613+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:20:13.613+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:20:13.613+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:20:13.616+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:20:13.646+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:20:13.646+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:20:13.651+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:20:13.651+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:20:13.656+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T19:21:32.408+0700] {processor.py:161} INFO - Started process (PID=50507) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:21:32.408+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:21:32.408+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:21:32.408+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:21:32.411+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:21:32.444+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:21:32.443+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:21:32.449+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:21:32.449+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:21:32.454+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.048 seconds
+[2025-06-22T19:22:53.606+0700] {processor.py:161} INFO - Started process (PID=50672) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:22:53.607+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:22:53.607+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:22:53.607+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:22:53.610+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:22:53.640+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:22:53.640+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:22:53.645+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:22:53.645+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:22:53.650+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.047 seconds
+[2025-06-22T19:24:15.626+0700] {processor.py:161} INFO - Started process (PID=50926) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:24:15.626+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:24:15.626+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:24:15.626+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:24:15.628+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:24:15.659+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:24:15.659+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:24:15.664+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:24:15.664+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:24:15.669+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.045 seconds
+[2025-06-22T19:26:58.483+0700] {processor.py:161} INFO - Started process (PID=51412) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:26:58.484+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:26:58.484+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:26:58.484+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:26:58.486+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:26:58.557+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:26:58.557+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:26:58.562+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:26:58.562+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:26:58.568+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.086 seconds
+[2025-06-22T19:28:09.594+0700] {processor.py:161} INFO - Started process (PID=51506) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:28:09.594+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:28:09.595+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:28:09.595+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:28:09.597+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:28:09.627+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:28:09.627+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:28:09.632+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:28:09.632+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:28:09.637+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T19:29:31.723+0700] {processor.py:161} INFO - Started process (PID=51665) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:29:31.724+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:29:31.724+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:29:31.724+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:29:31.727+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:29:31.757+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:29:31.757+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:29:31.762+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:29:31.761+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:29:31.767+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T19:30:52.272+0700] {processor.py:161} INFO - Started process (PID=52504) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:30:52.273+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:30:52.273+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:30:52.273+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:30:52.276+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:30:52.306+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:30:52.306+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:30:52.311+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:30:52.311+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:30:52.315+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.045 seconds
+[2025-06-22T19:32:12.631+0700] {processor.py:161} INFO - Started process (PID=52755) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:32:12.632+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:32:12.632+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:32:12.632+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:32:12.635+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:32:12.665+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:32:12.665+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:32:12.670+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:32:12.670+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:32:12.675+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.045 seconds
+[2025-06-22T19:33:34.467+0700] {processor.py:161} INFO - Started process (PID=53026) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:33:34.467+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:33:34.468+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:33:34.468+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:33:34.470+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:33:34.501+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:33:34.500+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:33:34.505+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:33:34.505+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:33:34.510+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.045 seconds
+[2025-06-22T19:34:57.192+0700] {processor.py:161} INFO - Started process (PID=53492) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:34:57.193+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:34:57.193+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:34:57.193+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:34:57.196+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:34:57.230+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:34:57.230+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:34:57.236+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:34:57.236+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:34:57.241+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.050 seconds
+[2025-06-22T19:36:16.681+0700] {processor.py:161} INFO - Started process (PID=53899) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:36:16.682+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:36:16.682+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:36:16.682+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:36:16.685+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:36:16.717+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:36:16.717+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:36:16.722+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:36:16.722+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:36:16.727+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.047 seconds
+[2025-06-22T19:44:40.329+0700] {processor.py:161} INFO - Started process (PID=54321) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:44:40.329+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:44:40.330+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:44:40.330+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:44:40.332+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:44:40.401+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:44:40.401+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:44:40.407+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:44:40.407+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:44:40.412+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.084 seconds
+[2025-06-22T19:46:04.224+0700] {processor.py:161} INFO - Started process (PID=54405) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:46:04.224+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:46:04.225+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:46:04.225+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:46:04.227+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:46:04.261+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:46:04.261+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:46:04.266+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:46:04.266+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:46:04.275+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.053 seconds
+[2025-06-22T19:47:16.649+0700] {processor.py:161} INFO - Started process (PID=54458) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:47:16.650+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:47:16.650+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:47:16.650+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:47:16.652+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:47:16.683+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:47:16.683+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:47:16.688+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:47:16.688+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:47:16.693+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.045 seconds
+[2025-06-22T19:48:41.809+0700] {processor.py:161} INFO - Started process (PID=54537) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:48:41.810+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:48:41.810+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:48:41.810+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:48:41.812+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:48:41.843+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:48:41.843+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:48:41.847+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:48:41.847+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:48:41.852+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T19:50:05.268+0700] {processor.py:161} INFO - Started process (PID=54605) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:50:05.268+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:50:05.269+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:50:05.268+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:50:05.271+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:50:05.301+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:50:05.301+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:50:05.306+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:50:05.306+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:50:05.311+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T19:51:29.111+0700] {processor.py:161} INFO - Started process (PID=54689) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:51:29.111+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:51:29.111+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:51:29.111+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:51:29.114+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:51:29.145+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:51:29.145+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:51:29.150+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:51:29.150+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:51:29.155+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.045 seconds
+[2025-06-22T19:52:41.397+0700] {processor.py:161} INFO - Started process (PID=55480) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:52:41.397+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:52:41.398+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:52:41.398+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:52:41.400+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:52:41.431+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:52:41.431+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:52:41.435+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:52:41.435+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:52:41.440+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.045 seconds
+[2025-06-22T19:54:04.538+0700] {processor.py:161} INFO - Started process (PID=56552) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:54:04.539+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:54:04.540+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:54:04.540+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:54:04.543+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:54:04.574+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:54:04.574+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:54:04.579+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:54:04.579+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:54:04.584+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.047 seconds
+[2025-06-22T19:55:28.367+0700] {processor.py:161} INFO - Started process (PID=56979) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:55:28.368+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:55:28.368+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:55:28.368+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:55:28.370+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:55:28.402+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:55:28.401+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:55:28.407+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:55:28.407+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:55:28.412+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.046 seconds
+[2025-06-22T19:56:50.111+0700] {processor.py:161} INFO - Started process (PID=57232) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:56:50.111+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:56:50.111+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:56:50.111+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:56:50.114+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:56:50.144+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:56:50.144+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:56:50.149+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:56:50.149+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:56:50.153+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.044 seconds
+[2025-06-22T19:58:13.301+0700] {processor.py:161} INFO - Started process (PID=57490) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:58:13.301+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2025-06-22T19:58:13.302+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:58:13.302+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:58:13.304+0700] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py
+[2025-06-22T19:58:13.336+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:58:13.336+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-06-22T19:58:13.341+0700] {logging_mixin.py:188} INFO - [2025-06-22T19:58:13.341+0700] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2025-06-21 00:00:00+00:00, run_after=2025-06-22 00:00:00+00:00
+[2025-06-22T19:58:13.346+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_task_group.py took 0.046 seconds

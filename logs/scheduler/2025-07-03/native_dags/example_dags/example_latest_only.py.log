@@ -1,0 +1,147 @@
+[2025-07-03T09:34:56.426+0700] {processor.py:161} INFO - Started process (PID=94760) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:34:56.427+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T09:34:56.427+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:34:56.427+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:34:56.429+0700] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:34:56.462+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:34:56.462+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:34:56.467+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:34:56.467+0700] {dag.py:3954} INFO - Setting next_dagrun for latest_only to 2025-07-02 20:00:00+00:00, run_after=2025-07-03 00:00:00+00:00
+[2025-07-03T09:34:56.472+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py took 0.047 seconds
+[2025-07-03T09:36:18.007+0700] {processor.py:161} INFO - Started process (PID=95663) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:36:18.008+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T09:36:18.008+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:36:18.008+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:36:18.010+0700] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:36:18.040+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:36:18.039+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:36:18.044+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:36:18.044+0700] {dag.py:3954} INFO - Setting next_dagrun for latest_only to 2025-07-02 20:00:00+00:00, run_after=2025-07-03 00:00:00+00:00
+[2025-07-03T09:36:18.049+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py took 0.044 seconds
+[2025-07-03T09:37:40.043+0700] {processor.py:161} INFO - Started process (PID=96002) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:37:40.044+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T09:37:40.044+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:37:40.044+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:37:40.046+0700] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:37:40.075+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:37:40.075+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:37:40.080+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:37:40.080+0700] {dag.py:3954} INFO - Setting next_dagrun for latest_only to 2025-07-02 20:00:00+00:00, run_after=2025-07-03 00:00:00+00:00
+[2025-07-03T09:37:40.085+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py took 0.043 seconds
+[2025-07-03T09:39:02.909+0700] {processor.py:161} INFO - Started process (PID=96386) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:39:02.910+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T09:39:02.910+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:39:02.910+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:39:02.912+0700] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:39:02.942+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:39:02.942+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:39:02.947+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:39:02.947+0700] {dag.py:3954} INFO - Setting next_dagrun for latest_only to 2025-07-02 20:00:00+00:00, run_after=2025-07-03 00:00:00+00:00
+[2025-07-03T09:39:02.952+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py took 0.044 seconds
+[2025-07-03T09:40:25.994+0700] {processor.py:161} INFO - Started process (PID=96815) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:40:25.995+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T09:40:25.995+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:40:25.995+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:40:25.998+0700] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:40:26.028+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:40:26.028+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:40:26.033+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:40:26.033+0700] {dag.py:3954} INFO - Setting next_dagrun for latest_only to 2025-07-02 20:00:00+00:00, run_after=2025-07-03 00:00:00+00:00
+[2025-07-03T09:40:26.038+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py took 0.045 seconds
+[2025-07-03T09:41:47.651+0700] {processor.py:161} INFO - Started process (PID=97230) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:41:47.652+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T09:41:47.652+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:41:47.652+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:41:47.654+0700] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:41:47.683+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:41:47.683+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:41:47.688+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:41:47.688+0700] {dag.py:3954} INFO - Setting next_dagrun for latest_only to 2025-07-02 20:00:00+00:00, run_after=2025-07-03 00:00:00+00:00
+[2025-07-03T09:41:47.692+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py took 0.043 seconds
+[2025-07-03T09:43:11.055+0700] {processor.py:161} INFO - Started process (PID=97572) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:43:11.055+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T09:43:11.055+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:43:11.055+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:43:11.057+0700] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:43:11.087+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:43:11.087+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:43:11.091+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:43:11.091+0700] {dag.py:3954} INFO - Setting next_dagrun for latest_only to 2025-07-02 20:00:00+00:00, run_after=2025-07-03 00:00:00+00:00
+[2025-07-03T09:43:11.096+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py took 0.042 seconds
+[2025-07-03T09:44:33.264+0700] {processor.py:161} INFO - Started process (PID=98041) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:44:33.265+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T09:44:33.265+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:44:33.265+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:44:33.267+0700] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:44:33.299+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:44:33.299+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:44:33.304+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:44:33.304+0700] {dag.py:3954} INFO - Setting next_dagrun for latest_only to 2025-07-02 20:00:00+00:00, run_after=2025-07-03 00:00:00+00:00
+[2025-07-03T09:44:33.309+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py took 0.045 seconds
+[2025-07-03T09:45:57.754+0700] {processor.py:161} INFO - Started process (PID=98387) to work on /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:45:57.755+0700] {processor.py:830} INFO - Processing file /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T09:45:57.755+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:45:57.755+0700] {dagbag.py:545} INFO - Filling up the DagBag from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:45:57.757+0700] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T09:45:57.786+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:45:57.786+0700] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-07-03T09:45:57.791+0700] {logging_mixin.py:188} INFO - [2025-07-03T09:45:57.791+0700] {dag.py:3954} INFO - Setting next_dagrun for latest_only to 2025-07-02 20:00:00+00:00, run_after=2025-07-03 00:00:00+00:00
+[2025-07-03T09:45:57.796+0700] {processor.py:183} INFO - Processing /Users/buinhathuy/airflow-venv/lib/python3.10/site-packages/airflow/example_dags/example_latest_only.py took 0.043 seconds
+[2025-07-03T14:41:40.020+0700] {processor.py:153} INFO - Started process (PID=71351) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:41:40.021+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T14:41:40.021+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:41:40.021+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:41:40.028+0700] {processor.py:753} INFO - DAG(s) dict_keys(['latest_only']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:41:40.209+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:41:40.209+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:41:40.229+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:41:40.229+0700] {dag.py:3452} INFO - Setting next_dagrun for latest_only to 2025-07-03T03:41:40.229760+00:00, run_after=2025-07-03T07:41:40.229760+00:00
+[2025-07-03T14:41:40.234+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py took 0.214 seconds
+[2025-07-03T14:42:39.693+0700] {processor.py:153} INFO - Started process (PID=71409) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:42:39.693+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T14:42:39.693+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:42:39.693+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:42:39.700+0700] {processor.py:753} INFO - DAG(s) dict_keys(['latest_only']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:42:39.874+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:42:39.874+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:42:39.894+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:42:39.894+0700] {dag.py:3452} INFO - Setting next_dagrun for latest_only to 2025-07-03T03:42:39.894785+00:00, run_after=2025-07-03T07:42:39.894785+00:00
+[2025-07-03T14:42:39.899+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py took 0.207 seconds
+[2025-07-03T14:43:39.517+0700] {processor.py:153} INFO - Started process (PID=71469) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:43:39.517+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T14:43:39.517+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:43:39.517+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:43:39.523+0700] {processor.py:753} INFO - DAG(s) dict_keys(['latest_only']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:43:39.697+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:43:39.697+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:43:39.718+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:43:39.718+0700] {dag.py:3452} INFO - Setting next_dagrun for latest_only to 2025-07-03T03:43:39.718288+00:00, run_after=2025-07-03T07:43:39.718288+00:00
+[2025-07-03T14:43:39.723+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py took 0.206 seconds
+[2025-07-03T14:45:01.902+0700] {processor.py:153} INFO - Started process (PID=71534) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:45:01.902+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T14:45:01.902+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:45:01.902+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:45:01.909+0700] {processor.py:753} INFO - DAG(s) dict_keys(['latest_only']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:45:02.086+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:45:02.086+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:45:02.108+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:45:02.108+0700] {dag.py:3452} INFO - Setting next_dagrun for latest_only to 2025-07-03T03:45:02.108023+00:00, run_after=2025-07-03T07:45:02.108023+00:00
+[2025-07-03T14:45:02.113+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py took 0.211 seconds
+[2025-07-03T14:46:01.696+0700] {processor.py:153} INFO - Started process (PID=71579) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:46:01.696+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T14:46:01.696+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:46:01.696+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:46:01.702+0700] {processor.py:753} INFO - DAG(s) dict_keys(['latest_only']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:46:01.877+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:46:01.877+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:46:01.898+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:46:01.898+0700] {dag.py:3452} INFO - Setting next_dagrun for latest_only to 2025-07-03T03:46:01.898186+00:00, run_after=2025-07-03T07:46:01.898186+00:00
+[2025-07-03T14:46:01.903+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py took 0.207 seconds
+[2025-07-03T14:47:00.392+0700] {processor.py:153} INFO - Started process (PID=71637) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:47:00.392+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T14:47:00.392+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:47:00.392+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:47:00.398+0700] {processor.py:753} INFO - DAG(s) dict_keys(['latest_only']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:47:00.573+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:47:00.573+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:47:00.594+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:47:00.594+0700] {dag.py:3452} INFO - Setting next_dagrun for latest_only to 2025-07-03T03:47:00.594132+00:00, run_after=2025-07-03T07:47:00.594132+00:00
+[2025-07-03T14:47:00.599+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py took 0.207 seconds
+[2025-07-03T14:48:00.775+0700] {processor.py:153} INFO - Started process (PID=71682) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:48:00.776+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T14:48:00.776+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:48:00.776+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:48:00.783+0700] {processor.py:753} INFO - DAG(s) dict_keys(['latest_only']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:48:00.967+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:48:00.967+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:48:00.989+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:48:00.989+0700] {dag.py:3452} INFO - Setting next_dagrun for latest_only to 2025-07-03T03:48:00.989568+00:00, run_after=2025-07-03T07:48:00.989568+00:00
+[2025-07-03T14:48:00.994+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py took 0.219 seconds
+[2025-07-03T14:49:05.125+0700] {processor.py:153} INFO - Started process (PID=71727) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:49:05.126+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T14:49:05.126+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:49:05.126+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:49:05.132+0700] {processor.py:753} INFO - DAG(s) dict_keys(['latest_only']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:49:05.325+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:49:05.325+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:49:05.330+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:49:05.330+0700] {dag.py:3452} INFO - Setting next_dagrun for latest_only to 2025-07-03T03:49:05.330454+00:00, run_after=2025-07-03T07:49:05.330454+00:00
+[2025-07-03T14:49:05.335+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py took 0.210 seconds
+[2025-07-03T14:50:03.939+0700] {processor.py:153} INFO - Started process (PID=73095) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:50:03.939+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T14:50:03.940+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:50:03.940+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:50:03.946+0700] {processor.py:753} INFO - DAG(s) dict_keys(['latest_only']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:50:04.139+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:50:04.139+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:50:04.144+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:50:04.144+0700] {dag.py:3452} INFO - Setting next_dagrun for latest_only to 2025-07-03T03:50:04.144535+00:00, run_after=2025-07-03T07:50:04.144535+00:00
+[2025-07-03T14:50:04.149+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py took 0.211 seconds
+[2025-07-03T14:51:04.590+0700] {processor.py:153} INFO - Started process (PID=73348) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:51:04.591+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T14:51:04.591+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:51:04.591+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:51:04.598+0700] {processor.py:753} INFO - DAG(s) dict_keys(['latest_only']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:51:04.790+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:51:04.789+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:51:04.794+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:51:04.794+0700] {dag.py:3452} INFO - Setting next_dagrun for latest_only to 2025-07-03T03:51:04.794737+00:00, run_after=2025-07-03T07:51:04.794737+00:00
+[2025-07-03T14:51:04.799+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py took 0.210 seconds
+[2025-07-03T14:52:05.113+0700] {processor.py:153} INFO - Started process (PID=73606) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:52:05.113+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T14:52:05.113+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:52:05.113+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:52:05.120+0700] {processor.py:753} INFO - DAG(s) dict_keys(['latest_only']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:52:05.316+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:52:05.316+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:52:05.321+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:52:05.321+0700] {dag.py:3452} INFO - Setting next_dagrun for latest_only to 2025-07-03T03:52:05.321559+00:00, run_after=2025-07-03T07:52:05.321559+00:00
+[2025-07-03T14:52:05.326+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py took 0.213 seconds
+[2025-07-03T14:53:05.018+0700] {processor.py:153} INFO - Started process (PID=73851) to work on /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:53:05.018+0700] {processor.py:743} INFO - Processing file /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-07-03T14:53:05.018+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:53:05.018+0700] {dagbag.py:532} INFO - Filling up the DagBag from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:53:05.025+0700] {processor.py:753} INFO - DAG(s) dict_keys(['latest_only']) retrieved from /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py
+[2025-07-03T14:53:05.222+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:53:05.222+0700] {dag.py:2705} INFO - Sync 1 DAGs
+[2025-07-03T14:53:05.227+0700] {logging_mixin.py:137} INFO - [2025-07-03T14:53:05.227+0700] {dag.py:3452} INFO - Setting next_dagrun for latest_only to 2025-07-03T03:53:05.227806+00:00, run_after=2025-07-03T07:53:05.227806+00:00
+[2025-07-03T14:53:05.232+0700] {processor.py:175} INFO - Processing /Users/buinhathuy/airflow/.venv/lib/python3.9/site-packages/airflow/example_dags/example_latest_only.py took 0.215 seconds
